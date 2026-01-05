@@ -1,0 +1,25 @@
+{
+  "name": "aqa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MariyaPasechnik/AQA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MariyaPasechnik/AQA/issues"
+  },
+  "homepage": "https://github.com/MariyaPasechnik/AQA#readme",
+  "devDependencies": {
+    "axios": "^1.13.2",
+    "jest": "^30.2.0"
+  }
+}
